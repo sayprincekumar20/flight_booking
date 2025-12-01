@@ -1,0 +1,677 @@
+{
+  "user_sessions": {
+    "session_1_20251201_050635": {
+      "user_id": 1,
+      "session_id": "session_1_20251201_050635",
+      "current_page": "payment",
+      "page_start_time": "2025-12-01T05:07:55.962898",
+      "journey_start_time": "2025-12-01T05:06:35.239112",
+      "pages_visited": [
+        "search",
+        "flight_selection",
+        "addons",
+        "payment"
+      ],
+      "dwell_times": {
+        "search": 15.725108,
+        "flight_selection": 7.326437,
+        "addons": 0.0062
+      }
+    },
+    "session_2_20251201_050818": {
+      "user_id": 2,
+      "session_id": "session_2_20251201_050818",
+      "current_page": "search",
+      "page_start_time": "2025-12-01T05:08:42.673944",
+      "journey_start_time": "2025-12-01T05:08:18.866766",
+      "pages_visited": [
+        "search",
+        "flight_selection"
+      ],
+      "dwell_times": {
+        "search": 23.793751,
+        "flight_selection": 0.013358
+      }
+    },
+    "session_7_20251201_050934": {
+      "user_id": 7,
+      "session_id": "session_7_20251201_050934",
+      "current_page": "addons",
+      "page_start_time": "2025-12-01T05:12:01.538540",
+      "journey_start_time": "2025-12-01T05:09:34.702585",
+      "pages_visited": [
+        "search",
+        "flight_selection",
+        "addons",
+        "payment"
+      ],
+      "dwell_times": {
+        "search": 25.231339,
+        "flight_selection": 12.640314,
+        "addons": 0.013145,
+        "payment": 22.982105
+      }
+    },
+    "session_4_20251201_051810": {
+      "user_id": 4,
+      "session_id": "session_4_20251201_051810",
+      "current_page": "payment",
+      "page_start_time": "2025-12-01T05:23:01.315332",
+      "journey_start_time": "2025-12-01T05:18:10.895154",
+      "pages_visited": [
+        "search",
+        "flight_selection",
+        "addons",
+        "payment"
+      ],
+      "dwell_times": {
+        "search": 13.465489,
+        "flight_selection": 22.93847,
+        "addons": 0.015106,
+        "payment": 82.69639
+      }
+    },
+    "session_3_20251201_052326": {
+      "user_id": 3,
+      "session_id": "session_3_20251201_052326",
+      "current_page": "search",
+      "page_start_time": "2025-12-01T05:23:47.161260",
+      "journey_start_time": "2025-12-01T05:23:26.237370",
+      "pages_visited": [
+        "search",
+        "flight_selection"
+      ],
+      "dwell_times": {
+        "search": 20.910591,
+        "flight_selection": 0.013242
+      }
+    },
+    "session_6_20251201_052838": {
+      "user_id": 6,
+      "session_id": "session_6_20251201_052838",
+      "current_page": "addons",
+      "page_start_time": "2025-12-01T05:29:16.414485",
+      "journey_start_time": "2025-12-01T05:28:38.784323",
+      "pages_visited": [
+        "search",
+        "flight_selection",
+        "addons",
+        "payment"
+      ],
+      "dwell_times": {
+        "search": 13.202905,
+        "flight_selection": 6.663994,
+        "addons": 0.012469,
+        "payment": 7.543055
+      }
+    },
+    "session_1_20251201_053335": {
+      "user_id": 1,
+      "session_id": "session_1_20251201_053335",
+      "current_page": "addons",
+      "page_start_time": "2025-12-01T05:34:09.171142",
+      "journey_start_time": "2025-12-01T05:33:35.859037",
+      "pages_visited": [
+        "search",
+        "flight_selection",
+        "addons",
+        "payment"
+      ],
+      "dwell_times": {
+        "search": 10.861823,
+        "flight_selection": 5.586454,
+        "addons": 0.01522,
+        "payment": 5.015535
+      }
+    },
+    "session_2_20251201_053435": {
+      "user_id": 2,
+      "session_id": "session_2_20251201_053435",
+      "current_page": "addons",
+      "page_start_time": "2025-12-01T05:35:52.268814",
+      "journey_start_time": "2025-12-01T05:34:35.148528",
+      "pages_visited": [
+        "search",
+        "flight_selection",
+        "addons",
+        "payment"
+      ],
+      "dwell_times": {
+        "search": 7.742748,
+        "flight_selection": 1.378024,
+        "addons": 0.01586,
+        "payment": 5.659325
+      }
+    },
+    "session_6_20251201_074602": {
+      "user_id": 6,
+      "session_id": "session_6_20251201_074602",
+      "current_page": "search",
+      "page_start_time": "2025-12-01T09:54:05.204445",
+      "journey_start_time": "2025-12-01T07:46:02.060164",
+      "pages_visited": [
+        "search",
+        "flight_selection",
+        "addons",
+        "payment"
+      ],
+      "dwell_times": {
+        "search": 7.766459,
+        "flight_selection": 1.976928,
+        "addons": 7633.281259,
+        "payment": 14.826591
+      }
+    },
+    "session_1_20251201_094917": {
+      "user_id": 1,
+      "session_id": "session_1_20251201_094917",
+      "current_page": "search",
+      "page_start_time": "2025-12-01T09:51:03.346226",
+      "journey_start_time": "2025-12-01T09:49:17.232178",
+      "pages_visited": [
+        "search",
+        "flight_selection"
+      ],
+      "dwell_times": {
+        "search": 9.678225,
+        "flight_selection": 0.013551
+      }
+    },
+    "session_2_20251201_095145": {
+      "user_id": 2,
+      "session_id": "session_2_20251201_095145",
+      "current_page": "search",
+      "page_start_time": "2025-12-01T09:52:06.543981",
+      "journey_start_time": "2025-12-01T09:51:45.468906",
+      "pages_visited": [
+        "search",
+        "flight_selection"
+      ],
+      "dwell_times": {
+        "search": 21.062996,
+        "flight_selection": 0.011966
+      }
+    },
+    "session_3_20251201_095317": {
+      "user_id": 3,
+      "session_id": "session_3_20251201_095317",
+      "current_page": "search",
+      "page_start_time": "2025-12-01T09:53:17.916989",
+      "journey_start_time": "2025-12-01T09:53:17.916991",
+      "pages_visited": [
+        "search"
+      ],
+      "dwell_times": {}
+    }
+  },
+  "page_visits": [
+    {
+      "user_id": 1,
+      "page": "search",
+      "timestamp": "2025-12-01T05:06:35.239111",
+      "dwell_time": 57.655364,
+      "session_id": "session_1_20251201_050635"
+    },
+    {
+      "user_id": 1,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:07:32.894531",
+      "dwell_time": 0.010503,
+      "session_id": "session_1_20251201_050635"
+    },
+    {
+      "user_id": 1,
+      "page": "search",
+      "timestamp": "2025-12-01T05:07:32.905065",
+      "dwell_time": 15.725108,
+      "session_id": "session_1_20251201_050635"
+    },
+    {
+      "user_id": 1,
+      "page": "addons",
+      "timestamp": "2025-12-01T05:07:48.630209",
+      "dwell_time": 0.0062,
+      "session_id": "session_1_20251201_050635"
+    },
+    {
+      "user_id": 1,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:07:48.636427",
+      "dwell_time": 7.326437,
+      "session_id": "session_1_20251201_050635"
+    },
+    {
+      "user_id": 2,
+      "page": "search",
+      "timestamp": "2025-12-01T05:08:18.866765",
+      "dwell_time": 23.793751,
+      "session_id": "session_2_20251201_050818"
+    },
+    {
+      "user_id": 2,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:08:42.660553",
+      "dwell_time": 0.013358,
+      "session_id": "session_2_20251201_050818"
+    },
+    {
+      "user_id": 7,
+      "page": "search",
+      "timestamp": "2025-12-01T05:09:34.702583",
+      "dwell_time": 17.507863,
+      "session_id": "session_7_20251201_050934"
+    },
+    {
+      "user_id": 7,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:09:52.210477",
+      "dwell_time": 0.011369,
+      "session_id": "session_7_20251201_050934"
+    },
+    {
+      "user_id": 7,
+      "page": "search",
+      "timestamp": "2025-12-01T05:09:52.221877",
+      "dwell_time": 5.164365,
+      "session_id": "session_7_20251201_050934"
+    },
+    {
+      "user_id": 7,
+      "page": "addons",
+      "timestamp": "2025-12-01T05:09:57.386283",
+      "dwell_time": 0.01291,
+      "session_id": "session_7_20251201_050934"
+    },
+    {
+      "user_id": 7,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:09:57.399225",
+      "dwell_time": 4.942447,
+      "session_id": "session_7_20251201_050934"
+    },
+    {
+      "user_id": 7,
+      "page": "payment",
+      "timestamp": "2025-12-01T05:10:02.341704",
+      "dwell_time": 9.514,
+      "session_id": "session_7_20251201_050934"
+    },
+    {
+      "user_id": 7,
+      "page": "addons",
+      "timestamp": "2025-12-01T05:10:11.855731",
+      "dwell_time": 13.877323,
+      "session_id": "session_7_20251201_050934"
+    },
+    {
+      "user_id": 7,
+      "page": "search",
+      "timestamp": "2025-12-01T05:10:25.733088",
+      "dwell_time": 34.924332,
+      "session_id": "session_7_20251201_050934"
+    },
+    {
+      "user_id": 7,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:11:00.657446",
+      "dwell_time": 0.014021,
+      "session_id": "session_7_20251201_050934"
+    },
+    {
+      "user_id": 7,
+      "page": "search",
+      "timestamp": "2025-12-01T05:11:00.671499",
+      "dwell_time": 25.231339,
+      "session_id": "session_7_20251201_050934"
+    },
+    {
+      "user_id": 7,
+      "page": "addons",
+      "timestamp": "2025-12-01T05:11:25.902884",
+      "dwell_time": 0.013145,
+      "session_id": "session_7_20251201_050934"
+    },
+    {
+      "user_id": 7,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:11:25.916061",
+      "dwell_time": 12.640314,
+      "session_id": "session_7_20251201_050934"
+    },
+    {
+      "user_id": 7,
+      "page": "payment",
+      "timestamp": "2025-12-01T05:11:38.556401",
+      "dwell_time": 22.982105,
+      "session_id": "session_7_20251201_050934"
+    },
+    {
+      "user_id": 4,
+      "page": "search",
+      "timestamp": "2025-12-01T05:18:10.895152",
+      "dwell_time": 17.640377,
+      "session_id": "session_4_20251201_051810"
+    },
+    {
+      "user_id": 4,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:18:28.535560",
+      "dwell_time": 0.015166,
+      "session_id": "session_4_20251201_051810"
+    },
+    {
+      "user_id": 4,
+      "page": "search",
+      "timestamp": "2025-12-01T05:18:28.550757",
+      "dwell_time": 14.486803,
+      "session_id": "session_4_20251201_051810"
+    },
+    {
+      "user_id": 4,
+      "page": "addons",
+      "timestamp": "2025-12-01T05:18:43.037595",
+      "dwell_time": 0.009268,
+      "session_id": "session_4_20251201_051810"
+    },
+    {
+      "user_id": 4,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:18:43.046887",
+      "dwell_time": 74.994241,
+      "session_id": "session_4_20251201_051810"
+    },
+    {
+      "user_id": 4,
+      "page": "payment",
+      "timestamp": "2025-12-01T05:19:58.041156",
+      "dwell_time": 82.69639,
+      "session_id": "session_4_20251201_051810"
+    },
+    {
+      "user_id": 4,
+      "page": "addons",
+      "timestamp": "2025-12-01T05:21:20.737563",
+      "dwell_time": 42.458343,
+      "session_id": "session_4_20251201_051810"
+    },
+    {
+      "user_id": 4,
+      "page": "search",
+      "timestamp": "2025-12-01T05:22:03.195937",
+      "dwell_time": 21.688385,
+      "session_id": "session_4_20251201_051810"
+    },
+    {
+      "user_id": 4,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:22:24.884353",
+      "dwell_time": 0.011785,
+      "session_id": "session_4_20251201_051810"
+    },
+    {
+      "user_id": 4,
+      "page": "search",
+      "timestamp": "2025-12-01T05:22:24.896168",
+      "dwell_time": 13.465489,
+      "session_id": "session_4_20251201_051810"
+    },
+    {
+      "user_id": 4,
+      "page": "addons",
+      "timestamp": "2025-12-01T05:22:38.361680",
+      "dwell_time": 0.015106,
+      "session_id": "session_4_20251201_051810"
+    },
+    {
+      "user_id": 4,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:22:38.376832",
+      "dwell_time": 22.93847,
+      "session_id": "session_4_20251201_051810"
+    },
+    {
+      "user_id": 3,
+      "page": "search",
+      "timestamp": "2025-12-01T05:23:26.237368",
+      "dwell_time": 20.910591,
+      "session_id": "session_3_20251201_052326"
+    },
+    {
+      "user_id": 3,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:23:47.147996",
+      "dwell_time": 0.013242,
+      "session_id": "session_3_20251201_052326"
+    },
+    {
+      "user_id": 6,
+      "page": "search",
+      "timestamp": "2025-12-01T05:28:38.784321",
+      "dwell_time": 10.192542,
+      "session_id": "session_6_20251201_052838"
+    },
+    {
+      "user_id": 6,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:28:48.976931",
+      "dwell_time": 0.014979,
+      "session_id": "session_6_20251201_052838"
+    },
+    {
+      "user_id": 6,
+      "page": "search",
+      "timestamp": "2025-12-01T05:28:48.991944",
+      "dwell_time": 13.202905,
+      "session_id": "session_6_20251201_052838"
+    },
+    {
+      "user_id": 6,
+      "page": "addons",
+      "timestamp": "2025-12-01T05:29:02.194883",
+      "dwell_time": 0.012469,
+      "session_id": "session_6_20251201_052838"
+    },
+    {
+      "user_id": 6,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:29:02.207383",
+      "dwell_time": 6.663994,
+      "session_id": "session_6_20251201_052838"
+    },
+    {
+      "user_id": 6,
+      "page": "payment",
+      "timestamp": "2025-12-01T05:29:08.871408",
+      "dwell_time": 7.543055,
+      "session_id": "session_6_20251201_052838"
+    },
+    {
+      "user_id": 1,
+      "page": "search",
+      "timestamp": "2025-12-01T05:33:35.859036",
+      "dwell_time": 11.81465,
+      "session_id": "session_1_20251201_053335"
+    },
+    {
+      "user_id": 1,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:33:47.673773",
+      "dwell_time": 0.018137,
+      "session_id": "session_1_20251201_053335"
+    },
+    {
+      "user_id": 1,
+      "page": "search",
+      "timestamp": "2025-12-01T05:33:47.691954",
+      "dwell_time": 10.861823,
+      "session_id": "session_1_20251201_053335"
+    },
+    {
+      "user_id": 1,
+      "page": "addons",
+      "timestamp": "2025-12-01T05:33:58.553814",
+      "dwell_time": 0.01522,
+      "session_id": "session_1_20251201_053335"
+    },
+    {
+      "user_id": 1,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:33:58.569076",
+      "dwell_time": 5.586454,
+      "session_id": "session_1_20251201_053335"
+    },
+    {
+      "user_id": 1,
+      "page": "payment",
+      "timestamp": "2025-12-01T05:34:04.155569",
+      "dwell_time": 5.015535,
+      "session_id": "session_1_20251201_053335"
+    },
+    {
+      "user_id": 2,
+      "page": "search",
+      "timestamp": "2025-12-01T05:34:35.148527",
+      "dwell_time": 62.307116,
+      "session_id": "session_2_20251201_053435"
+    },
+    {
+      "user_id": 2,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:35:37.455675",
+      "dwell_time": 0.017024,
+      "session_id": "session_2_20251201_053435"
+    },
+    {
+      "user_id": 2,
+      "page": "search",
+      "timestamp": "2025-12-01T05:35:37.472727",
+      "dwell_time": 7.742748,
+      "session_id": "session_2_20251201_053435"
+    },
+    {
+      "user_id": 2,
+      "page": "addons",
+      "timestamp": "2025-12-01T05:35:45.215513",
+      "dwell_time": 0.01586,
+      "session_id": "session_2_20251201_053435"
+    },
+    {
+      "user_id": 2,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T05:35:45.231408",
+      "dwell_time": 1.378024,
+      "session_id": "session_2_20251201_053435"
+    },
+    {
+      "user_id": 2,
+      "page": "payment",
+      "timestamp": "2025-12-01T05:35:46.609462",
+      "dwell_time": 5.659325,
+      "session_id": "session_2_20251201_053435"
+    },
+    {
+      "user_id": 6,
+      "page": "search",
+      "timestamp": "2025-12-01T07:46:02.060162",
+      "dwell_time": 24.155424,
+      "session_id": "session_6_20251201_074602"
+    },
+    {
+      "user_id": 6,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T07:46:26.215768",
+      "dwell_time": 1.12074,
+      "session_id": "session_6_20251201_074602"
+    },
+    {
+      "user_id": 6,
+      "page": "search",
+      "timestamp": "2025-12-01T07:46:27.336561",
+      "dwell_time": 7.766459,
+      "session_id": "session_6_20251201_074602"
+    },
+    {
+      "user_id": 6,
+      "page": "addons",
+      "timestamp": "2025-12-01T07:46:35.103060",
+      "dwell_time": 0.016435,
+      "session_id": "session_6_20251201_074602"
+    },
+    {
+      "user_id": 6,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T07:46:35.119537",
+      "dwell_time": 1.976928,
+      "session_id": "session_6_20251201_074602"
+    },
+    {
+      "user_id": 6,
+      "page": "payment",
+      "timestamp": "2025-12-01T07:46:37.096492",
+      "dwell_time": 14.826591,
+      "session_id": "session_6_20251201_074602"
+    },
+    {
+      "user_id": 1,
+      "page": "search",
+      "timestamp": "2025-12-01T09:49:17.232176",
+      "dwell_time": 70.633377,
+      "session_id": "session_1_20251201_094917"
+    },
+    {
+      "user_id": 1,
+      "page": "search",
+      "timestamp": "2025-12-01T09:50:27.865681",
+      "dwell_time": 25.788676,
+      "session_id": "session_1_20251201_094917"
+    },
+    {
+      "user_id": 1,
+      "page": "search",
+      "timestamp": "2025-12-01T09:50:53.654384",
+      "dwell_time": 9.678225,
+      "session_id": "session_1_20251201_094917"
+    },
+    {
+      "user_id": 1,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T09:51:03.332640",
+      "dwell_time": 0.013551,
+      "session_id": "session_1_20251201_094917"
+    },
+    {
+      "user_id": 2,
+      "page": "search",
+      "timestamp": "2025-12-01T09:51:45.468905",
+      "dwell_time": 21.062996,
+      "session_id": "session_2_20251201_095145"
+    },
+    {
+      "user_id": 2,
+      "page": "flight_selection",
+      "timestamp": "2025-12-01T09:52:06.531932",
+      "dwell_time": 0.011966,
+      "session_id": "session_2_20251201_095145"
+    },
+    {
+      "user_id": 6,
+      "page": "addons",
+      "timestamp": "2025-12-01T07:46:51.923107",
+      "dwell_time": 7633.281259,
+      "session_id": "session_6_20251201_074602"
+    }
+  ],
+  "active_sessions": {
+    "1": "session_1_20251201_053335",
+    "2": "session_2_20251201_053435",
+    "7": "session_7_20251201_050934",
+    "4": "session_4_20251201_051810",
+    "3": "session_3_20251201_052326",
+    "6": "session_6_20251201_052838",
+    "6": "session_6_20251201_074602",
+    "1": "session_1_20251201_094917",
+    "2": "session_2_20251201_095145",
+    "3": "session_3_20251201_095317"
+  },
+  "last_updated": "2025-12-01T09:56:30.908295"
+}
